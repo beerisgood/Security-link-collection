@@ -72,3 +72,5 @@
 * [GPUThor](https://gputhor.com) - Amplifying Rowhammer Attacks via Non-Uniform Patterns to Exploit ECC-Protected GPUs
 * Apple Reference Image: A New Approach for [Verified Photography](https://security.apple.com/blog/apple-reference-image)
 * [Blocking](https://webkit.org/blog/18438/blocking-identity-resolution-infrastructure/) Identity Resolution Infrastructure
+* Secure Exclaves [and](https://security.apple.com/blog/secure-exclaves/) Ambient Sensing
+
