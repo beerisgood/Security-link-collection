@@ -73,4 +73,5 @@
 * Apple Reference Image: A New Approach for [Verified Photography](https://security.apple.com/blog/apple-reference-image)
 * [Blocking](https://webkit.org/blog/18438/blocking-identity-resolution-infrastructure/) Identity Resolution Infrastructure
 * Secure Exclaves [and](https://security.apple.com/blog/secure-exclaves/) Ambient Sensing
+* Project [Quantum Leap](https://blog.cloudflare.com/project-quantum-leap/): Cloudflare will be fully post-quantum in 2027 / Post-quantum cryptography is [still safe](https://blog.cloudflare.com/pq-is-still-safe/)
 
